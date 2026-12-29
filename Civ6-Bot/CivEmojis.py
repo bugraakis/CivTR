@@ -1,4 +1,4 @@
-# civ_emojis.py
+# CivEmojis.py
 # Her medeniyetin Discord emoji karşılığı.
 # Özel sunucu emojileri için: "<:emoji_adi:emoji_id>" formatında gir.
 # Unicode emoji için doğrudan karakteri yaz: "🗽"

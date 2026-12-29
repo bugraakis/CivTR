@@ -1,4 +1,4 @@
-# leader_emojis.py
+# LeaderEmojis.py
 # Lider adı → Discord sunucu emojisinin ADI (ID gerekmez; bot runtime'da guild'den çeker).
 # Bot, discord.utils.get(guild.emojis, name=...) ile tam <:name:id> formatını alır.
 # Emoji yüklenmemişse veya bulunamazsa boş string döner.

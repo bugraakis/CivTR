@@ -3,5 +3,5 @@ WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 COPY . .
-WORKDIR /app/civ6_bot
-CMD ["python", "bot.py"]
+WORKDIR /app/Civ6-Bot
+CMD ["python", "Bot.py"]

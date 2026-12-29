@@ -25,10 +25,10 @@ from dotenv import load_dotenv
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
 
-from leaders import CIVS, LEADERS_BY_CIV, image_url
-from civ_emojis import CIV_EMOJIS
-from leader_emojis import LEADER_EMOJI_NAMES
-import database as db
+from Leaders import CIVS, LEADERS_BY_CIV, image_url
+from CivEmojis import CIV_EMOJIS
+from LeaderEmojis import LEADER_EMOJI_NAMES
+import Database as db
 
 load_dotenv()
 TOKEN = os.getenv("DISCORD_TOKEN")
@@ -2518,7 +2518,7 @@ async def uploademojis_command(interaction: discord.Interaction):
         return
 
     import io as _io
-    from leaders import _RAW, image_url as _img_url
+    from Leaders import _RAW, image_url as _img_url
 
     leader_to_civ = {leader: civ for civ, leader in _RAW}
     existing = {e.name for e in interaction.guild.emojis}
